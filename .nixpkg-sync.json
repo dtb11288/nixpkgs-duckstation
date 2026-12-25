@@ -1,0 +1,11 @@
+{
+  "kind": "url-binary",
+  "upstream": "stenzek/duckstation",
+  "version_file": "nix/package.nix",
+  "version_grep": "version = \"[^\"]+\"",
+  "version_url": "https://api.github.com/repos/stenzek/duckstation/releases/tags/preview",
+  "latest_version_jq": "\"preview-\" + (.updated_at | sub(\"Z$\"; \"\") | gsub(\"[T:]\"; \"-\"))",
+  "pinned_paths": [],
+  "pinned_flake_regex": "sha256-",
+  "sync_script": "bash scripts/sync-release.sh"
+}
