@@ -1,10 +1,10 @@
 { appimageTools, fetchurl, lib }:
 
 let
-  version = "preview-2026-12-31-05-48-34";
+  version = "preview-2026-12-31-11-44-06";
   src = fetchurl {
     url = "https://github.com/stenzek/duckstation/releases/download/preview/DuckStation-x64.AppImage";
-    hash = "sha256-vLtRoL7SUX9mGLnfVHAzSE6WBlLBcWV7Quis6hraE8E=";
+    hash = "sha256-22pc5B1fbBReui97WmGNmUAFtb3FeFuGb3YysJXfWWQ=";
   };
   contents = appimageTools.extract {
     pname = "duckstation";
