@@ -9,6 +9,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: duckstation-automation
+  cancel-in-progress: false
+
 env:
   NIX_CONFIG: experimental-features = nix-command flakes
 
